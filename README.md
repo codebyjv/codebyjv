@@ -12,19 +12,18 @@
 
 ## 🚀 Meu Roadmap (Próximos 6 meses)
 
-- [] Mapear minha carreira com o Canvas de Carreira
-- [] Criar meu README de Perfil Profissional
-- [] Subir 2 projetos completo com documentação no GitHub
+- [x] Mapear minha carreira com o Canvas de Carreira
+- [x] Criar meu README de Perfil Profissional
+- [x] Subir 2 projetos completo com documentação no GitHub
 - [] Melhorar meu nível de Inglês para leitura técnica
 
 ## 📂 Projetos em Destaque
 
 | Projeto | Descrição | Stack Principal |
 |---------|-----------|-----------------|
-| [Alicia Costa - Site](https://github.com/codebyjv/AliciaCosta-Site) | Site institucional onepage mobile-first dedicado a um espaço à beleza e bem-estar. |
-HTML, CSS e JavaScript |
-| [Automação com Google Apps Script](https://github.com/codebyjv/Google_Automation) | Ferramenta de uso interno utilizando Google Apps Script integrada com HTML para automatização de envio de e-mail em massa. |
-HTML, CSS, JavaScript e Google Sheets API |
+| [Alicia Costa - Site](https://github.com/codebyjv/AliciaCosta-Site) | Site institucional onepage mobile-first dedicado a um espaço à beleza e bem-estar. | HTML, CSS e JavaScript |
+| [Automação com Google Apps Script](https://github.com/codebyjv/Google_Automation) | Ferramenta de uso interno utilizando Google Apps Script integrada com HTML para automatização de envio de e-mail em massa. | HTML, CSS, JavaScript e Google Sheets API |
+| [Cris Hair - Web Service] |(Em desenvolvimento) | Site para agendamento e gerenciamento de um salão de cabelereiro com pagamento on-line. | HTML, CSS e JavaScript, Mercado Pago API |
 
 ## 📪 Como falar comigo
 - 💼 [LinkedIn] (https://www.linkedin.com/in/joaov-sant/)
