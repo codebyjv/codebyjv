@@ -10,13 +10,6 @@
 ![CSS Badge](https://img.shields.io/badge/CSS-639?logo=css&logoColor=fff&style=for-the-badge)
 ![JavaScript Badge](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000&style=for-the-badge)
 
-## 🚀 Meu Roadmap (Próximos 6 meses)
-
-- [x] Mapear minha carreira com o Canvas de Carreira
-- [x] Criar meu README de Perfil Profissional
-- [x] Subir 2 projetos completo com documentação no GitHub
-- [] Melhorar meu nível de Inglês para leitura técnica
-
 ## 📂 Projetos em Destaque
 
 | Projeto | Descrição | Stack Principal |
