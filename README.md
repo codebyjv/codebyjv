@@ -16,7 +16,7 @@
 |---------|-----------|-----------------|
 | [Alicia Costa - Site](https://github.com/codebyjv/AliciaCosta-Site) | Site institucional onepage mobile-first dedicado a um espaço à beleza e bem-estar. | HTML, CSS e JavaScript |
 | [Automação com Google Apps Script](https://github.com/codebyjv/Google_Automation) | Ferramenta de uso interno utilizando Google Apps Script integrada com HTML para automatização de envio de e-mail em massa. | HTML, CSS, JavaScript e Google Sheets API |
-| [Cris Hair - Web Service] |(Em desenvolvimento) | Site para agendamento e gerenciamento de um salão de cabelereiro com pagamento on-line. | HTML, CSS e JavaScript, Mercado Pago API |
+| [Meu Bolso - Financeiro](https://github.com/codebyjv/meu-bolso) | Aplicativo de controle financeiro pessoal centralizador de contas com dashboard. | Next.js, TypeScript, PostgreSQL, Prisma e Tailwind CSS |
 
 ## 📪 Como falar comigo
 - 💼 [LinkedIn] (https://www.linkedin.com/in/joaov-sant/)
